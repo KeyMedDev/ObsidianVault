@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "ae08a8a49c9f1efc",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1e3d8621c12d4ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e53f14d3f16853bf",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "66fb63ead450e7ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "861fce5b6ecdb941",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "81b2de66ada259c2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f488aa4494031093",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "eb3835a27aec2147",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 226.5
+  },
+  "right": {
+    "id": "233529074666f38e",
+    "type": "split",
+    "children": [
+      {
+        "id": "04811a338e4bce5a",
+        "type": "tabs",
+        "dimension": 34.123711340206185,
+        "children": [
+          {
+            "id": "08760b03105e423b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "zettelkasten/Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled"
+            }
+          },
+          {
+            "id": "f77c0bf50eb3d2b8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "zettelkasten/Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "62d6d03bb8052cdb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a7b6de0d912db65a",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "e74783027dd64c90",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bc0162c303b2a5f5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "zettelkasten/Untitled.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          },
+          {
+            "id": "f4e299facd5b6004",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
+            }
+          },
+          {
+            "id": "0f006a698921c916",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "fa01c3a02c2f2b4c",
+        "type": "tabs",
+        "dimension": 65.87628865979381,
+        "children": [
+          {
+            "id": "76fc9dcf923877e5",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 291.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "obsidian-day-planner:Open Multi-Day View": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "iconic:Open rulebook": false,
+      "rss-dashboard:RSS dashboard": false,
+      "rss-dashboard:RSS discover": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "e53f14d3f16853bf",
+  "lastOpenFiles": [
+    "zettelkasten/Untitled.md",
+    "Desarrollo Web/01 Aspectos Basicos/Conexion entre Ordenadores y el Desarrollo Web.md",
+    "2026-04-21.md",
+    "Desarrollo Web/01 Aspectos Basicos/Capas de Arquitectura de un Ordenador.md",
+    "Desarrollo Web/Aspectos Basicos de la Web.md",
+    "Desarrollo Web/01 Aspectos Basicos",
+    "Desarrollo Web",
+    "2026-02-18.md",
+    "zettelkasten",
+    "2026-02-15.md",
+    "2026-01-25.md",
+    "Learning & Work/01 To-Do/2026-01-25.md",
+    "Learning & Work/01 To-Do/2026-01-26.md",
+    "Learning & Work/01 To-Do/2026-01-24.md",
+    "Learning & Work/01 To-Do/2026-01-27.md",
+    "Excalidraw/Drawing 2026-02-04 11.10.39.excalidraw.md",
+    "Excalidraw"
+  ]
+}

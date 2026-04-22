@@ -1,0 +1,286 @@
+{
+  "main": {
+    "id": "8f57cd42864daac6",
+    "type": "split",
+    "children": [
+      {
+        "id": "0788fe016d533446",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58eedb199f3488a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 To-Do/2026-01-24.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-01-24"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cf6bca2b63a13cea",
+    "type": "split",
+    "children": [
+      {
+        "id": "bde07e72a9d1c958",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "76844abc3a9f04e3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "6050b89563ef1f49",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1d254ee060782d1c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 223.5
+  },
+  "right": {
+    "id": "c043f518a32d5748",
+    "type": "split",
+    "children": [
+      {
+        "id": "c05ea8cbcedfb17a",
+        "type": "tabs",
+        "dimension": 30.15706806282723,
+        "children": [
+          {
+            "id": "f5091364e0ad71f6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "TEST.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TEST"
+            }
+          },
+          {
+            "id": "0dbdb5abca1ebd7a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "TEST.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TEST"
+            }
+          },
+          {
+            "id": "83ab8572f55a3784",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9b3aabfa0f282f21",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01 To-Do/2026-01-24.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de 2026-01-24"
+            }
+          },
+          {
+            "id": "3ae90cbd4918b741",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "7fd241aff6a973d5",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "cb7e4e95cf8e2a08",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "3f4afd07bee3c859",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "01 To-Do/2026-01-24.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Notas al pie"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "0e327798b0558871",
+        "type": "tabs",
+        "dimension": 69.84293193717276,
+        "children": [
+          {
+            "id": "6f6130951acf4721",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 292.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
+      "iconic:Abrir libro de reglas": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "obsidian-day-planner:Open Multi-Day View": false,
+      "obsidian-kanban:Create new board": false,
+      "rss-dashboard:RSS dashboard": false,
+      "rss-dashboard:RSS discover": false,
+      "obsidian42-brat:BRAT": false
+    }
+  },
+  "active": "58eedb199f3488a3",
+  "lastOpenFiles": [
+    "01 To-Do/2026-01-26.md",
+    "01 To-Do/2026-01-24.md",
+    "01 To-Do/2026-01-25.md",
+    "2026-01-27.md",
+    "05 Resources/b5955d3a-2bb5-43f7-bc64-778a470077b8.mov",
+    "02 Inbox/test.md",
+    "02 Inbox/nota atomica.md",
+    "05 Resources/Templades/nota test.md",
+    "05 Resources/Templades/plantilla nota rapida.md",
+    "02 Inbox/2026-01-24.md",
+    "Sin nombre",
+    "05 Resources/Images",
+    "---",
+    "05 Resources/Attachments/617867436_1463207192034148_6787053593445233936_n.jpg",
+    "05 Resources/Attachments",
+    "05 Resources/Templades",
+    "05 Resources",
+    "04 Projects",
+    "03 Notes/Principal Notes",
+    "03 Notes/Atoms Notes",
+    "Test/TEST DE RELACION.md",
+    "Test/Lorem Ipsum.md",
+    "2026-01-24.md",
+    "TEST.md",
+    "Excalidraw/Drawing 2026-01-24 02.32.27.excalidraw.md",
+    "Excalidraw/Drawing 2026-01-24 02.31.40.excalidraw.md",
+    "Untitled Kanban 2.md",
+    "Untitled Kanban.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Untitled Kanban 1.md",
+    "TaskNotes/Tasks/TEST01.md",
+    "TaskNotes/Tasks/test03.md",
+    "TaskNotes/Tasks/ewewew.md",
+    "TaskNotes/Tasks/tes022.md",
+    "TaskNotes/Tasks/ghgh.md",
+    "TaskNotes/Tasks/fdsdf.md",
+    "TaskNotes/Tasks/tes3p.md",
+    "Welcome.md"
+  ]
+}
